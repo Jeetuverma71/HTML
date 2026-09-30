@@ -1,0 +1,59 @@
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+#lakshya {
+    font-size:100px;
+    letter-spacing:20px;
+    text-shadow:10px 10px 10px red;
+
+}
+p {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 30px;
+    
+}
+
+#anu{
+    font-style: italic;
+    font-variant: small-caps;
+    line-height: 1;
+    letter-spacing: 1px;
+    word-spacing: 30px ;
+}
+
+#vikash{
+    text-align: center;
+     border: 1px solid red; 
+
+}
+
+#nilesh{
+     border: 1px solid red; 
+    text-align: center;
+    text-decoration:underline dotted; 
+    text-decoration:underline wavy; 
+
+    
+
+    text-transform:capitalize;
+    text-transform:lowercase
+    /* text-transform: uppercase; */
+
+}
+
+
+em{
+    font-style: normal;
+}
+
+#color {
+    color:rgb(93, 221, 33);
+    color: #111181;
+    color: rgb(189,110,110);
+    color: rgba(6, 92, 3, 0.637);
+
+    color: hsl(360, 100%, 30%)
+
+}

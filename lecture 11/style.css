@@ -1,0 +1,66 @@
+h1 {
+    /* background-color: rgb(241, 239, 97) */
+    font-size: 100px;
+}
+
+#wrapper {
+    /* background: linear-gradient(to left,blue,aqua); */
+    /* background: linear-gradient(to left,blue,aqua,red,yellow,pink,green); */
+
+    /* background:radial-gradient(circle,red,yellow); */
+    /* background: conic-gradient(red,yellow,green); */
+/* 
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStBSLe9nYubnxZfLGElB103nm62b3D3SEoSWhOYBOmDw&s);
+
+     border: 1px solid black;
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: contain;
+
+
+    height:400px */
+
+    /* border-width: 1px;
+    border-style: solid;
+    border-color:red; */
+
+    border : 2px solid navy;
+
+    border: 10px groove blueviolet;
+    padding: 40px;
+
+    height:500px;
+
+}
+p{
+    /* padding : 40px; */
+    /* padding: top right bottom left; */
+    border: 2px solid red;
+    padding: 0px 0px 0px 40px;
+}
+
+#max{
+    border:1px solid red;
+    margin: auto;
+    text-align: center;
+
+}
+#roxy{
+    border:1px solid red;
+    width: 100px;
+    margin: auto;
+}
+
+span{
+    display: inline-block;
+    /* margin: auto; */
+    width: 50px;
+    height: 50px;
+}
+
+#bholu{
+    padding: 40px;
+    border: 2px 
+    
+
+}

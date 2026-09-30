@@ -1,0 +1,48 @@
+
+
+span{
+    color: purple;
+
+}
+
+h3 {
+    color:rgb(0, 255,4);
+ }
+
+ a , li  {
+    color:rgb(221, 134, 34);
+
+ }
+ .hello{
+    color:brown;
+ }
+ .hello{
+    background-color: fuchsia;
+ }
+ #nihal{
+    color:aqua
+ }
+ div p{
+    color: blue
+ }
+ a ~ p {
+   color:red
+ }
+#nihal:hover {
+   background-color:rgb(214, 29, 29);
+}
+
+li:hover{
+   color: red
+}
+
+#lakshya{
+   font-size:10px ;
+}
+p{
+   font-size: 10px;
+   font-weight: 900;
+}
+#anu{
+   font-style: italic;
+}
