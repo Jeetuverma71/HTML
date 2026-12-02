@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tables</title>
+    <style>
+        table,
+        tr,
+        td ,th,tfoot {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <h1> Table</h1>
+        <table>
+            <tr>
+                <td>1</td>
+                <td>1</td>
+
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>4</td>
+            </tr>
+        </table>
+        <h2>student score</h2>
+
+        <table>
+            <thead>
+                <hr>
+                    <th>student/subject</th>
+                    <th>maths</th>
+                    <th>hindi</th>
+                    <th>english</th>
+                    <th>science</th>
+                </hr>
+
+            </thead>
+            <tbody>
+            
+            <tr>
+                <td>jeetu</td>
+                <td>80</td>
+                <td>60</td>
+                <td>56</td>
+                <td>78</td>
+            </tr>
+            <tr>
+                <td>neha</td>
+                <td>69</td>
+                <td>89</td>
+                <td>70</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>munni</td>
+                <td>60</td>
+                <td>99</td>
+                <td>50</td>
+                <td>80</td>
+            </tr>
+            <tr>
+                <td>astha</td>
+                <td>78</td>
+                <td>45</td>
+                <td>56</td>
+                <td>77</td>
+            </tr>
+
+            </tbody>
+<tfoot>
+    <th>total</th>
+    <th>500</th>
+    <th>400</th>
+    <th>700</th>
+    <th>600</th>
+</tfoot>            
+
+            <caption>student score</caption>
+ 
+        </table>
+
+        <h2>rowspan and colspan</h2>
+
+        <table>
+            <tr>
+                <th rowspan="2"></th>
+                <th colspan="2" style="text-align: center;">Average</th>
+                <th rowspan="2">Red eyes</th>
+            </tr>
+            <tr>
+                
+                <th>height</th>
+                <th>weight</th>
+                
+            </tr>
+            <tr>
+                <th>males</th>
+                <td>1.9</td>
+                <td>0.0003</td>
+                <td>40%</td>
+            </tr>
+            <tr>
+                <th>females</th>
+                <td>1.9</td>
+                <td>0.002</td>
+                <td>43%</td>
+            </tr>
+            <caption> A test table with marge cells </caption>
+        </table>
+
+    </div>
+</body>
+
+</html>
